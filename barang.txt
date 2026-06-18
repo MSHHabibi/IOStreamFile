@@ -1,0 +1,5 @@
+Buku Tulis;5000.0;20
+Pulpen;3000.0;30
+Air Mineral;4000.0;25
+Roti;7000.0;15
+Kopi Sachet;2500.0;40
